@@ -1,0 +1,12 @@
+{
+  "name": "Alice",
+  "age": 31,
+  "email": "alice.smith@example.com",
+  "address": {
+    "city": "San Francisco",
+    "country": "USA",
+    "zipcode": "94102"
+  },
+  "hobbies": ["reading", "hiking"],
+  "premium": true
+}

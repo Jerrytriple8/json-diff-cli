@@ -1,0 +1,31 @@
+{
+  "name": "json-diff-cli",
+  "version": "1.0.0",
+  "description": "A lightweight command-line tool for comparing JSON files with beautiful, human-readable output",
+  "main": "index.js",
+  "bin": {
+    "json-diff": "./bin/json-diff.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "json",
+    "diff",
+    "compare",
+    "cli",
+    "tool",
+    "comparison",
+    "validator",
+    "api-testing"
+  ],
+  "author": "Jerrytriple8",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Jerrytriple8/json-diff-cli.git"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
